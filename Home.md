@@ -71,6 +71,8 @@ spoordok-digital-twin/
 
 [Plan van Aanpak](https://newuniversity-my.sharepoint.com/:w:/r/personal/garik_sandrosyan1_student_nhlstenden_com/Documents/HBO-ICT%202.2%20Groep%201%20-%20Digital%20Twin%20Plan%20van%20Aanpak.docx?d=w1decf2bfe00b426eb7c3a10f7914f11a&csf=1&web=1&e=5jKQ8w)
 
+[GitKraken](https://www.gitkraken.com/)
+
 ---
 
 
