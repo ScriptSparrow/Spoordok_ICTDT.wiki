@@ -28,8 +28,8 @@ Development van een Digital Twin voor het Spoordok gebied in Leeuwarden. De simu
 ## Tech Stack
 
 **Backend**: 
-* Java 17, 
-* Spring Boot 3.x, 
+* Java 21, 
+* Spring Boot, 
 * Maven
 
 **Frontend**: 
