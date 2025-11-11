@@ -52,11 +52,17 @@ Development van een Digital Twin voor het Spoordok gebied in Leeuwarden. De simu
 ## Repository Structuur
 ```
 spoordok-digital-twin/
-├── backend/          # Spring Boot API
-├── frontend/         # CesiumJS visualization
-├── docs/             # Documentatie en rapporten
-├── docker/           # Container configuratie
-└── tests/            # Test suites en rapporten
+├── backend/                  # Spring Boot API
+│   ├── src/                  # Java/Kotlin code
+│   ├── resources/            # Configuratiebestanden
+│   └── tests/                # Unit/integration tests voor backend (JUnit)
+├── frontend/                 # CesiumJS visualization
+│   ├── src/                  # Frontend code (JavaScript/Cesium)
+│   ├── public/               # Statische assets
+│   └── tests/                # Unit/e2e tests voor frontend (Jest of Cypress)
+├── docs/                     # Documentatie en rapporten
+└── docker/                   # Container configuratie
+
 ```
 
 ---
